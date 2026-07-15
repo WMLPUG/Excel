@@ -1,0 +1,41 @@
+Apellido,Nombre,Correo electrónico,Trabajo,Sueldo,Tipo de contrato,Carga familiar,Residencia,Edad,Fecha de ingreso,Departamento,Bonificación mensual
+López Hernández,Andrea Valeria,alopez@empresa.com,Asistente,500,Planta,0,Este,34,44350,Administración,89.1
+Mendoza Fernández,Carlos Juan,cmendoza@empresa.com,Técnico especialista,760,Planta,0,Oeste,20,43263,Operaciones,117.27
+Torres Pérez,Lucía Diego,ltorres@empresa.com,Jefatura,1000,Temporal,4,Oeste,26,45385,Gerencia,170.83
+Cruz González,Javier María,jcruz@empresa.com,Jefatura,1000,Planta,3,Sur,36,44979,Gerencia,191.13
+Ortiz Hernández,Valeria Sofía,vortiz@empresa.com,Pasantes,350,Temporal,3,Norte,39,45373,Recursos Humanos,75.92
+Pérez González,Daniela Pedro,dperez@empresa.com,Pasantes,350,Planta,0,Oeste,37,43737,Recursos Humanos,35.87
+Ramírez Pérez,Mario Valeria,mramirez@empresa.com,Asistente,500,Temporal,3,Este,19,45742,Administración,62.94
+Herrera Sánchez,Sofía Valeria,sherrera@empresa.com,Analista,870,Temporal,3,Norte,40,45741,Análisis de Datos,88.18
+Castro Hernández,Luis Pedro,lcastro@empresa.com,Contador,950,Planta,0,Oeste,36,44086,Finanzas,205.46
+Paredes Hernández,Camila Sofía,cparedes@empresa.com,Contador,950,Temporal,1,Este,29,43703,Finanzas,127.4
+Villalba Martínez,Tomás Luis,tvillalba@empresa.com,Contador,950,Planta,3,Norte,35,45067,Finanzas,108.65
+Ríos González,Elena María,erios@empresa.com,Jefatura,1000,Planta,2,Oeste,26,45512,Gerencia,162.77
+Mejía Martínez,Francisco Ana,fmejia@empresa.com,Jefatura,1000,Temporal,1,Oeste,37,43641,Gerencia,141.67
+Guzmán García,Natalia José,nguzman@empresa.com,Analista,870,Temporal,4,Oeste,35,43832,Análisis de Datos,156.47
+Salazar González,Mateo Juan,msalazar@empresa.com,Contador,950,Planta,1,Este,40,45672,Finanzas,214.31
+León Sánchez,Fernanda Valeria,fleon@empresa.com,Analista,870,Temporal,3,Este,20,44154,Análisis de Datos,105.53
+Suárez Fernández,Iván Pedro,isuarez@empresa.com,Asistente,500,Temporal,3,Oeste,25,45121,Administración,97.84
+Aguilar Martínez,Patricia María,paguilar@empresa.com,Pasantes,350,Planta,1,Este,20,44549,Recursos Humanos,75.92
+Bravo González,Esteban Sofía,ebravo@empresa.com,Pasantes,350,Planta,2,Norte,27,43841,Recursos Humanos,79.5
+Cedeño Díaz,Gabriela Valeria,gcedeno@empresa.com,Técnico especialista,760,Planta,1,Este,21,44513,Operaciones,136.84
+Navarro González,Mariana Ana,mnavarro@empresa.com,Asistente,500,Planta,2,Este,31,45172,Administración,93.04
+Silva Fernández,Héctor María,hsilva@empresa.com,Técnico especialista,760,Temporal,2,Este,32,44487,Operaciones,105.54
+Reyes Hernández,Julia Laura,jreyes@empresa.com,Asistente,500,Temporal,3,Oeste,32,45771,Administración,60.98
+Pazmiño Díaz,Andrés Diego,apazmino@empresa.com,Contador,950,Temporal,1,Sur,32,45741,Finanzas,177.07
+Zambrano Hernández,Lorena Ana,lzambrano@empresa.com,Técnico especialista,760,Planta,1,Este,29,45121,Operaciones,79.45
+Vallejo Rodríguez,Renato Laura,rvallejo@empresa.com,Analista,870,Temporal,4,Norte,21,45668,Análisis de Datos,132.03
+Martínez García,Paola Ana,pmartinez@empresa.com,Analista,870,Planta,4,Este,24,44806,Análisis de Datos,149.37
+Santos Pérez,Felipe Luis,fsantos@empresa.com,Pasantes,350,Temporal,3,Oeste,19,45189,Recursos Humanos,80.67
+Granda Rodríguez,Karina Diego,kgranda@empresa.com,Analista,870,Planta,0,Oeste,18,44320,Análisis de Datos,201.16
+Cordero Rodríguez,Benjamín Ana,bcordero@empresa.com,Contador,950,Temporal,0,Sur,18,43131,Finanzas,147.48
+Chávez Martínez,Tatiana Laura,tchavez@empresa.com,Analista,870,Planta,3,Norte,22,43348,Análisis de Datos,185.7
+Montero Hernández,Óscar Laura,ómontero@empresa.com,Analista,870,Temporal,0,Norte,20,43806,Análisis de Datos,101.39
+Acosta Hernández,Angélica Juan,aacosta@empresa.com,Asistente,500,Planta,2,Oeste,27,43436,Administración,83.37
+Figueroa Fernández,Marco Juan,mfigueroa@empresa.com,Asistente,500,Planta,4,Norte,24,45185,Administración,74.11
+Guerrero Martínez,Brenda Valeria,bguerrero@empresa.com,Jefatura,1000,Temporal,0,Este,26,43842,Gerencia,142.18
+Merino Hernández,Sebastián Pedro,smerino@empresa.com,Contador,950,Temporal,1,Oeste,27,44964,Finanzas,216.11
+Arellano Sánchez,Noelia José,narellano@empresa.com,Asistente,500,Planta,4,Norte,36,45730,Administración,55.21
+Luna González,Raúl Diego,rluna@empresa.com,Jefatura,1000,Planta,0,Este,34,43142,Gerencia,160.77
+Vega González,Claudia Pedro,cvega@empresa.com,Contador,950,Planta,4,Este,35,43970,Finanzas,131.74
+Carrillo Ruiz,Diego Ana,dcarrillo@empresa.com,Técnico especialista,760,Temporal,0,Este,31,43844,Operaciones,107.35
